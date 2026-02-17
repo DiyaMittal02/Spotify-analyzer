@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv
+venv/
+ENV/
+.env
+
+# Streamlit
+.streamlit/
+.cache/
+
+# Data & Models (Optional - keeping them for now as per user request to 'push everything proper')
+# If you want to ignore large files, uncomment below:
+# data/*.csv
+# models/*.pkl
+
+# OS
+.DS_Store
+Thumbs.db
