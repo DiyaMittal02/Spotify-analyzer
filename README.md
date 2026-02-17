@@ -2,6 +2,8 @@
 
 A professional-grade Machine Learning SaaS platform designed to analyze Spotify listening habits and predict track success using Random Forest intelligence.
 
+**🔗 [Live Web Application](https://spotify-analyzer-lmtrsnoee9wn9zfppeiydn.streamlit.app/)**
+
 ![Spotify Analytics](https://images.unsplash.com/photo-1614680376593-902f74cf0d41?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80)
 
 ## 🚀 Features
